@@ -1,0 +1,25 @@
+# ANCA — Abhishek Naag Coaching Academy
+
+> ANCA is a premier commerce coaching academy in Kopar Khairane, Navi Mumbai, Maharashtra, India, offering academic coaching for HSC Commerce (Classes 11 & 12), CA Foundation, CMA Foundation, and ICSE students. Rated 4.9★ on Google.
+
+## Official Website & Pages
+- Homepage: https://ancaeducation.in/
+- About ANCA & Founder Abhishek Naag: https://ancaeducation.in/about.html
+- Courses & Syllabi: https://ancaeducation.in/courses.html
+- Results & Hall of Fame: https://ancaeducation.in/results.html
+- Concept Capsules™ (Visual Knowledge Hub): https://ancaeducation.in/concept-capsules.html
+- Life at ANCA & Gallery: https://ancaeducation.in/life-at-anca.html
+- Student & Parent Reviews: https://ancaeducation.in/reviews.html
+- Admissions & Batches: https://ancaeducation.in/admissions.html
+- Contact & Campus Location: https://ancaeducation.in/contact.html
+
+## Key Information
+- Founder & Head Mentor: Abhishek Naag
+- Academy Address: Shop No. 12 & 13, Balaji Exotica, Sector 9 Kopar Khairane Road, Navi Mumbai, Maharashtra 400709, India
+- Phone Numbers: +91 91369 25961 / +91 93212 13295
+- Service Areas: Kopar Khairane, Vashi, Ghansoli, Sanpada, Airoli, Navi Mumbai
+- Academic Achievements: 93.33% HSC Top Rank (Vivek Kavde), 92.00% 2nd Rank (Alexia Pinto), 90.00% 3rd Rank (Rohit Choudhary); 99/100 records in Book-Keeping & Accountancy and Mathematics.
+
+## Crawl Guidance
+- XML Sitemap: https://ancaeducation.in/sitemap.xml
+- Robots: https://ancaeducation.in/robots.txt
